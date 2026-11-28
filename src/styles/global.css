@@ -2,10 +2,13 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Story Script", cursive;
-  --font-story: "Ubuntu", sans-serif;
+  --font-story: "Story Script", cursive;
+  --font-ubuntu: "Ubuntu", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
 }
 
 body {
-    font-family: var(--font-story);
+    font-family: var(--font-ubuntu);
 }
+
